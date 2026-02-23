@@ -1,0 +1,440 @@
+/* ================== GLOBAL RESET (SAMA DENGAN ENTRY) ================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================== BODY STYLES (SAMA DENGAN ENTRY) ================== */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f8fafc;
+    color: #1f2937;
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ================== HEADER (SAMA PERSIS DENGAN ENTRY) ================== */
+.header {
+    background-color: white;
+    border-bottom: 2px solid #059669;
+    padding: 16px 0;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 0;
+}
+
+.header-container {
+    width: 100%;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: 700;
+    color: #059669;
+    white-space: nowrap;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    color: #059669;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 20px;
+    border: 2px solid #059669;
+    transition: all 0.2s ease;
+    background: white;
+    white-space: nowrap;
+    border-radius: 0;
+}
+
+.nav-btn:hover {
+    background-color: #059669;
+    color: white;
+}
+
+/* ================== MAIN CONTENT (SAMA DENGAN ENTRY) ================== */
+.main-content {
+    width: 100%;
+    padding: 20px;
+}
+
+/* ================== SECTION TITLE (SAMA DENGAN ENTRY) ================== */
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 15px;
+    padding: 15px 0;
+    border-bottom: 2px solid #059669;
+    background: white;
+    padding: 15px;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 20px;
+    width: 100%;
+    border-radius: 0;
+}
+
+/* ================== TABLE CONTAINER (SAMA DENGAN ENTRY) ================== */
+.table-container {
+    background: white;
+    border: 1px solid #e5e7eb;
+    overflow: auto;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    border-radius: 0;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    min-width: 1000px;
+}
+
+.data-table thead {
+    background-color: #f9fafb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.data-table th {
+    color: #374151;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 2px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+    white-space: nowrap;
+    background-color: #f9fafb;
+    border-radius: 0;
+}
+
+.data-table th:last-child {
+    border-right: none;
+}
+
+.data-table td {
+    padding: 12px 12px;
+    font-size: 13px;
+    color: #4b5563;
+    border-bottom: 1px solid #f3f4f6;
+    border-right: 1px solid #f3f4f6;
+    vertical-align: middle;
+    border-radius: 0;
+}
+
+.data-table td:last-child {
+    border-right: none;
+}
+
+/* ================== ZEBRA STRIPING (SAMA DENGAN ENTRY) ================== */
+.data-table tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.data-table tbody tr:hover {
+    background-color: #f3f4f6 !important;
+}
+
+/* ================== BUTTON TABLE (SAMA DENGAN ENTRY) ================== */
+.btn-table {
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid;
+    background: white;
+    min-width: 100px;
+    border-radius: 0;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    color: #059669;
+    border-color: #059669;
+    background: #d1fae5;
+    transition: all 0.2s ease;
+}
+
+.btn-table:hover {
+    background: #059669;
+    color: white;
+    border-color: #059669;
+}
+
+/* ================== BUTTON BACK (SAMA DENGAN ENTRY) ================== */
+.btn-back {
+    background: #f3f4f6;
+    color: #4b5563;
+    border: 1px solid #d1d5db;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    border-radius: 0;
+    transition: all 0.2s ease;
+}
+
+.btn-back:hover {
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.back-button-container {
+    width: 100%;
+    text-align: left;
+    padding: 10px 0;
+}
+
+/* ================== NO DATA STATE (SAMA DENGAN ENTRY) ================== */
+.no-data {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6b7280;
+    width: 100%;
+    border-radius: 0;
+}
+
+.no-data-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.no-data-text {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.no-data-subtext {
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+/* ================== SCROLLBAR STYLING (SAMA DENGAN ENTRY) ================== */
+.table-container::-webkit-scrollbar {
+    height: 10px;
+    width: 10px;
+}
+
+.table-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 0;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+    background: #059669;
+    border-radius: 0;
+    border: 2px solid #f1f1f1;
+}
+
+.table-container::-webkit-scrollbar-thumb:hover {
+    background: #047857;
+}
+
+/* ================== TEXT ALIGNMENT ================== */
+.text-center {
+    text-align: center !important;
+}
+
+/* ================== ACTION COLUMN ================== */
+.action-column {
+    text-align: center;
+    width: 120px;
+}
+
+/* ================== BATCH STYLING ================== */
+.batch-code {
+    font-weight: 700;
+    color: #059669;
+    background: #f0fdf4;
+    padding: 6px 12px;
+    border-radius: 0;
+    border: 2px solid #a7f3d0;
+    display: inline-block;
+}
+
+/* ================== DATE STYLING ================== */
+.date-cell {
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: #4b5563;
+    white-space: nowrap;
+}
+
+/* ================== WEIGHT STYLING ================== */
+.weight-cell {
+    font-weight: 600;
+    color: #1f2937;
+    font-family: 'Courier New', monospace;
+}
+
+/* ================== FULL SCREEN OPTIMIZATION ================== */
+.table-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================== TABLE HEADER CONSISTENCY ================== */
+.data-table thead tr {
+    background-color: #f9fafb !important;
+}
+
+/* ================== CONTENT SECTION (SAMA DENGAN ENTRY) ================== */
+.content-section {
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+/* ================== FIXED TABLE HEIGHT FOR FULL SCREEN ================== */
+@media (min-width: 768px) {
+    .table-container {
+        max-height: calc(100vh - 250px);
+        min-height: 400px;
+    }
+}
+
+/* ================== FORM STYLES IN TABLE ================== */
+form {
+    margin: 0;
+    padding: 0;
+    display: inline;
+}
+
+form button {
+    margin: 0;
+    border-radius: 0;
+}
+
+/* ================== RESPONSIVE (SAMA DENGAN ENTRY) ================== */
+@media (max-width: 992px) {
+    .header-container {
+        padding: 10px 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-buttons {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .nav-btn {
+        padding: 7px 14px;
+        font-size: 13px;
+        border-radius: 0;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 10px;
+    }
+
+    .data-table {
+        min-width: 1000px;
+    }
+
+    .data-table th,
+    .data-table td {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .btn-table {
+        min-width: 80px;
+        padding: 6px 10px;
+        font-size: 11px;
+        border-radius: 0;
+    }
+
+    .section-title {
+        font-size: 18px;
+        padding: 12px;
+        border-radius: 0;
+    }
+
+    .nav-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+        min-width: 120px;
+        border-radius: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-container {
+        padding: 8px 10px;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .main-content {
+        padding: 8px;
+    }
+
+    .section-title {
+        font-size: 16px;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .nav-btn {
+        padding: 6px 10px;
+        font-size: 11px;
+        min-width: 100px;
+        border-radius: 0;
+    }
+
+    .btn-back {
+        padding: 10px 20px;
+        font-size: 13px;
+        border-radius: 0;
+    }
+
+    .batch-code {
+        padding: 4px 8px;
+        border-radius: 0;
+    }
+}

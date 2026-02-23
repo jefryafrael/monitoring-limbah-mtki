@@ -1,0 +1,755 @@
+/* ================== GLOBAL RESET ================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* ================== HEADER ================== */
+.header {
+    background-color: white;
+    border-bottom: 3px solid #ffb400;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* HEADER KIRI - JUDUL (PALING KIRI) */
+.brand-title {
+    font-size: 24px;
+    font-weight: 900;
+    color: #198754;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+/* HEADER KANAN - TOMBOL (PALING KANAN) */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* TOMBOL DENGAN BACKGROUND HIJAU SOLID */
+.nav-btn {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px 28px;
+    background: #198754;
+    border: 2px solid #198754;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    text-align: center;
+}
+
+.nav-btn:hover {
+    background-color: #157347;
+    border-color: #157347;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(25, 135, 84, 0.3);
+}
+
+.nav-btn:active {
+    background-color:'#ffb400';
+    border-color:'#ffb400';
+    color: '#000';
+    transform: translateY(1px);
+    box-shadow: 0 2px 8px rgba(255, 180, 0, 0.3);
+}
+
+/* USER INFO */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #198754;
+    font-weight: 600;
+    padding: 10px 20px;
+    background: rgba(25, 135, 84, 0.1);
+    border: 1px solid rgba(25, 135, 84, 0.2);
+    white-space: nowrap;
+}
+
+.user-status-dot {
+    width: 10px;
+    height: 10px;
+    background: #28a745;
+    border-radius: 50%;
+}
+
+/* ================== HERO SECTION ================== */
+.hero-section {
+    position: relative;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 90%;
+    max-width: 1200px;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 64px;
+    font-weight: 900;
+    color: white;
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.5);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-title span {
+    color: #ffb400;
+}
+
+.hero-subtitle {
+    font-size: 22px;
+    opacity: 0.95;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.stat-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.stat-number {
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffb400;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 16px;
+    opacity: 0.9;
+    letter-spacing: 1px;
+}
+
+/* ================== BACKGROUND STRIP ================== */
+.marquee-strip {
+    background-color: #f8f9fa;
+    overflow: hidden;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.marquee-text {
+    white-space: nowrap;
+    font-size: 90px;
+    font-weight: 800;
+    color: rgba(25, 135, 84, 0.05);
+    animation: marqueeScroll 25s linear infinite;
+    font-family: 'Playfair Display', serif;
+}
+
+@keyframes marqueeScroll {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ================== MONITORING SECTION ================== */
+.monitoring-section {
+    padding: 100px 0;
+    background-color: white;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-title {
+    font-size: 48px;
+    font-weight: 900;
+    color: #198754;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: #ffb400;
+}
+
+.section-description {
+    font-size: 18px;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* ================== CARDS ================== */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    align-items: start;
+}
+
+/* Grid untuk card histori batch (full width) */
+.full-width-grid {
+    grid-column: 1 / -1;
+    margin-top: 50px;
+    position: relative;
+}
+
+.monitoring-card {
+    background: white;
+    border: 2px solid #e0e0e0;
+    padding: 40px 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.monitoring-card .card-table-container {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+.monitoring-card .final-table {
+    font-size: 12px;
+    width: 100%;
+}
+
+.monitoring-card .final-table th,
+.monitoring-card .final-table td {
+    padding: 8px 5px;
+}
+
+.monitoring-card .final-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+}
+
+.monitoring-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border: 2px solid #ffb400;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 10px;
+}
+
+.monitoring-card:hover::before {
+    opacity: 1;
+}
+
+.monitoring-card:hover {
+    border-color: #198754;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    background: #198754;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    color: white;
+    font-size: 28px;
+    border-radius: 50%;
+}
+
+.card-value {
+    font-size: 48px;
+    font-weight: 800;
+    color: #198754;
+    margin-bottom: 15px;
+    line-height: 1;
+}
+
+.card-label {
+    font-size: 20px;
+    color: #333;
+    font-weight: 600;
+    padding: 12px 25px;
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    display: inline-block;
+    border-radius: 6px;
+}
+
+/* ================== TABLE STYLES ================== */
+.card-table-container {
+    margin-top: 25px;
+    text-align: left;
+}
+
+.card-table-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+    text-align: center;
+}
+
+.final-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* Container untuk tabel histori dengan scroll */
+.histori-table-container {
+    position: relative;
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    margin-top: 15px;
+}
+
+/* Tabel khusus untuk histori batch */
+.histori-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.histori-table th,
+.histori-table td {
+    border: 1px solid #e0e0e0;
+    padding: 10px 8px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.histori-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.histori-table tr:hover {
+    background-color: rgba(25, 135, 84, 0.05);
+}
+
+.histori-table td:nth-child(1) {
+    width: 40px;
+}
+
+.histori-table td:nth-child(2) {
+    text-align: left;
+    font-weight: 600;
+    color: #198754;
+}
+
+.histori-table td:nth-child(7) {
+    font-weight: 600;
+    color: #198754;
+}
+
+/* Tombol scroll */
+.scroll-buttons {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    z-index: 20;
+}
+
+.scroll-btn {
+    width: 20px;
+    height: 20px;
+    background: #198754;
+    border: none;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    transition: all 0.3s;
+    opacity: 0.7;
+}
+
+.scroll-btn:hover {
+    background: #157347;
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.scroll-btn:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.scroll-indicator {
+    position: absolute;
+    right: 20px;
+    top: 45px;
+    font-size: 10px;
+    color: #666;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2px 6px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    z-index: 20;
+}
+
+.final-table th {
+    border: 1px solid #e0e0e0;
+    padding: 8px 6px;
+    background: #f8f9fa;
+    font-weight: 600;
+    text-align: center;
+}
+
+.final-table td {
+    border: 1px solid #eee;
+    padding: 8px 6px;
+}
+
+.final-table th:nth-child(1),
+.final-table td:nth-child(1) {
+    width: 40px;
+    text-align: center;
+}
+
+.final-table th:nth-child(2),
+.final-table td:nth-child(2) {
+    text-align: left;
+}
+
+.final-table th:nth-child(3),
+.final-table td:nth-child(3),
+.final-table th:nth-child(4),
+.final-table td:nth-child(4),
+.final-table th:nth-child(5),
+.final-table td:nth-child(5) {
+    text-align: right;
+}
+
+.final-table tr:hover {
+    background-color: rgba(25, 135, 84, 0.05);
+}
+
+/* ================== FOOTER ================== */
+.footer {
+    background-color: #198754;
+    color: white;
+    padding: 60px 0 30px;
+    border-top: 3px solid #ffb400;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-title {
+    font-size: 28px;
+    font-weight: 900;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+}
+
+.footer-subtitle {
+    font-size: 16px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.footer-copyright {
+    font-size: 14px;
+    opacity: 0.7;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 1200px) {
+    .header-container {
+        padding: 0 30px;
+    }
+
+    .hero-title {
+        font-size: 56px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .histori-table {
+        font-size: 11px;
+    }
+
+    .scroll-buttons {
+        right: 10px;
+    }
+}
+
+@media (max-width: 992px) {
+    .header {
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 20px;
+    }
+
+    .brand-title {
+        text-align: center;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .header-right {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .nav-btn {
+        flex: 1;
+        min-width: 0;
+        justify-content: center;
+        padding: 10px 20px;
+    }
+
+    .user-info {
+        flex: 1;
+        min-width: 0;
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: 48px;
+    }
+
+    .hero-subtitle {
+        font-size: 20px;
+    }
+
+    .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .marquee-text {
+        font-size: 70px;
+    }
+
+    .histori-table th,
+    .histori-table td {
+        padding: 8px 5px;
+    }
+
+    .scroll-buttons {
+        display: none; /* Sembunyikan tombol scroll di mobile */
+    }
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        padding: 0 15px;
+    }
+
+    .brand-title {
+        font-size: 20px;
+    }
+
+    .nav-btn {
+        font-size: 14px;
+        padding: 8px 15px;
+        min-width: 100px;
+    }
+
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+        padding: 0 20px;
+    }
+
+    .section-title {
+        font-size: 36px;
+    }
+
+    .marquee-text {
+        font-size: 50px;
+        height: 80px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .monitoring-card {
+        padding: 35px 25px;
+    }
+
+    .card-value {
+        font-size: 42px;
+    }
+
+    .final-table {
+        font-size: 11px;
+    }
+
+    .histori-table {
+        font-size: 10px;
+    }
+
+    .histori-table th,
+    .histori-table td {
+        padding: 6px 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-title {
+        font-size: 18px;
+    }
+
+    .nav-btn {
+        font-size: 13px;
+        padding: 8px 12px;
+        min-width: 90px;
+    }
+
+    .user-info {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .hero-title {
+        font-size: 28px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+
+    .hero-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .marquee-text {
+        font-size: 40px;
+        height: 70px;
+    }
+
+    .final-table {
+        font-size: 10px;
+    }
+
+    .histori-table {
+        font-size: 9px;
+    }
+}
